@@ -29,7 +29,7 @@ window.PORTAL_DATA = {
     contacts: [
       { label: "GitHub", value: "github.com/pkj99", url: "https://github.com/pkj99", icon: "code" },
       { label: "Email", value: "james.peng.pkj@gmail.com", url: "mailto:james.peng.pkj@gmail.com", icon: "mail" },
-      { label: "Portal", value: "pkj99.github.io/demo", url: "https://pkj99.github.io/demo", icon: "globe" }
+      { label: "Portal", value: "pkj99.github.io/portal", url: "https://pkj99.github.io/portal", icon: "globe" }
     ]
   },
 
@@ -251,22 +251,22 @@ window.PORTAL_DATA = {
           url: "https://pkj99.github.io/demo/slm"
         },
         {
-          id: "ai-vod",
-          name: "VOD",
+          id: "ai-cyber",
+          name: "Cyber",
           tag: "點播影片服務",
           platform: "Web / Mobile",
           status: "STREAMING",
           statusType: "live",
           icon: "clapperboard",
           directOpen: true,
-          summary: "彙整DYTT電影、經典懷舊影片播放清單。",
+          summary: "彙整經典電影、懷舊影片播放清單。",
           highlights: [
             "免額外設定源，直接連線官方高穩定直播流",
             "支援多頻道快速切換與即時新聞掌握",
             "手機、平板與智慧電視瀏覽器皆可順暢觀看"
           ],
-          actionText: "開啟 VOD 服務",
-          url: "https://pkj99.github.io/yt/vod"
+          actionText: "開啟 Cyber 服務",
+          url: "https://pkj99.github.io/cyber"
         }
       ]
     },
