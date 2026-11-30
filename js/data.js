@@ -11,9 +11,9 @@ window.PORTAL_DATA = {
     tagline: "匯聚 IPTV 應用、AI 範例展示、YouTube 資源與 APK 下載的跨裝置科技入口。",
     bio: "專注於影音串流架構、跨平台 Android TV 應用整合、YouTube 精選頻道策展，以及生成式 AI（Game、MV、Voice、webLLM、SLM）實驗性開發。支援桌機與手機跨裝置順暢瀏覽。",
     stats: [
-      { label: "IPTV 應用", value: "06", unit: "APPS" },
       { label: "AI 範例", value: "05", unit: "DEMOS" },
       { label: "YouTube", value: "06", unit: "FEEDS" },
+      { label: "IPTV 應用", value: "06", unit: "APPS" },
       { label: "APK 下載", value: "06", unit: "APKS" }
     ],
     skills: [
@@ -34,124 +34,6 @@ window.PORTAL_DATA = {
   },
 
   categories: [
-    {
-      id: "iptv",
-      title: "IPTV 應用",
-      subtitle: "01 // STREAMING & TV APPLICATIONS",
-      icon: "tv",
-      accent: "cyan",
-      description: "精選六款高相容性電視直播與影視聚合應用，涵蓋電視盒、遙控器優化、行動端與免安裝網頁串流。",
-      items: [
-        {
-          id: "tvbox",
-          name: "TVBox",
-          tag: "開源影視殼",
-          platform: "Android TV / 手機",
-          status: "APK + 設定源",
-          statusType: "apk",
-          icon: "tv",
-          summary: "高自由度開源影視聚合平台，支援自訂介面配置（JSON 倉庫源）、多線路切換與遙控器操作。",
-          highlights: [
-            "支援點播資源與直播 M3U/TXT 播放清單",
-            "提供極簡介面與歷史觀看紀錄同步",
-            "相容 Android 5.0+ 電視盒與手機觸控",
-            "https://pkj99.github.io/demo/media/tvbox.json"
-          ],
-          actionText: "查看設定與資源",
-          url: "#apk"
-        },
-        {
-          id: "freedtv",
-          name: "FreeDTV",
-          tag: "數位電視直播",
-          platform: "Android / TV",
-          status: "LIVE / APK",
-          statusType: "live",
-          icon: "antenna",
-          summary: "專注於免費數位電視與公開頻道聚合的輕量串流工具，啟動快速、頻道切換流暢。",
-          highlights: [
-            "內建 EPG 電子節目表單與頻道分類",
-            "低延遲 HLS/DASH 串流解碼優化",
-            "支援畫面比例調整與硬體解碼切換",
-            "https://pkj99.github.io/demo/tv/"
-          ],
-          actionText: "開啟應用資訊",
-          url: "#apk"
-        },
-        {
-          id: "mytv",
-          name: "myTV",
-          tag: "專屬串流端點",
-          platform: "Android / 跨裝置",
-          status: "DEMO",
-          statusType: "live",
-          icon: "play",
-          summary: "簡潔直覺的個人化電視直播應用，主打穩定低卡頓播放體驗與收藏頻道快速叫出。",
-          highlights: [
-            "一鍵收藏常用頻道與開機自動啟動選項",
-            "支援雙解碼引擎與自動斷線重連",
-            "深色護眼介面設計，適合客廳大螢幕",
-            "http://epg.51zmt.top:8000/e.xml"
-          ],
-          actionText: "檢視應用詳情",
-          url: "#apk"
-        },
-        {
-          id: "webtv",
-          name: "webTV",
-          tag: "免安裝網頁播放",
-          platform: "Browser / Mobile",
-          status: "ONLINE",
-          statusType: "live",
-          icon: "globe",
-          summary: "基於 HTML5 與 HLS.js 的免安裝網頁版 IPTV 播放器，打開手機或電腦瀏覽器即可即時觀看。",
-          highlights: [
-            "支援 M3U / M3U8 線上匯入與即時搜尋頻道",
-            "響應式自適應設計，手機直橫屏無縫切換",
-            "無須安裝 APK，iOS Safari 亦可順暢播放",
-            "https://pkj99.github.io/demo/media/webtv.json"
-          ],
-          actionText: "進入 webTV 展示",
-          url: "https://example.com/webtv"
-        },
-        {
-          id: "tivimate",
-          name: "Tivimate",
-          tag: "專業電視播放器",
-          platform: "Android TV / Google TV",
-          status: "TV PRO",
-          statusType: "apk",
-          icon: "tv",
-          summary: "專為大螢幕電視與遙控器打造的旗艦級 IPTV 播放器，提供現代化 EPG 節目牆與多畫面預覽。",
-          highlights: [
-            "支援多組 M3U / Xtream Codes 訂閱管理",
-            "流暢的電視節目表（EPG）與回看時間軸",
-            "支援子母畫面（PiP）、多分割視窗與排程錄影",
-            "https://pkj99.github.io/demo/media/iptv.m3u"
-          ],
-          actionText: "檢視 Tivimate 資源",
-          url: "#apk"
-        },
-        {
-          id: "diyp",
-          name: "DIYP",
-          tag: "經典影音直播殼",
-          platform: "Android TV / 電視盒",
-          status: "CLASSIC APK",
-          statusType: "apk",
-          icon: "play",
-          summary: "極致輕巧、啟動迅速的經典電視直播殼，廣泛支援各類傳統 TXT/M3U 節目源與百川影音協議。",
-          highlights: [
-            "佔用記憶體極低，老舊電視盒也能流暢運行",
-            "支援自訂節目源連結與本地快取清單",
-            "換台零延遲體驗與簡潔遙控器上下鍵選台",
-            "https://pkj99.github.io/iptv/m3u/iltv.txt"
-          ],
-          actionText: "檢視 DIYP 資源",
-          url: "#apk"
-        }
-      ]
-    },
     {
       id: "ai",
       title: "AI 範例展示",
@@ -385,6 +267,124 @@ window.PORTAL_DATA = {
           ],
           actionText: "進入 Karaoke 歡唱",
           url: "https://pkj99.github.io/yt/ytktv.html"
+        }
+      ]
+    },
+    {
+      id: "iptv",
+      title: "IPTV 應用",
+      subtitle: "01 // STREAMING & TV APPLICATIONS",
+      icon: "tv",
+      accent: "cyan",
+      description: "精選六款高相容性電視直播與影視聚合應用，涵蓋電視盒、遙控器優化、行動端與免安裝網頁串流。",
+      items: [
+        {
+          id: "tvbox",
+          name: "TVBox",
+          tag: "開源影視殼",
+          platform: "Android TV / 手機",
+          status: "APK + 設定源",
+          statusType: "apk",
+          icon: "tv",
+          summary: "高自由度開源影視聚合平台，支援自訂介面配置（JSON 倉庫源）、多線路切換與遙控器操作。",
+          highlights: [
+            "支援點播資源與直播 M3U/TXT 播放清單",
+            "提供極簡介面與歷史觀看紀錄同步",
+            "相容 Android 5.0+ 電視盒與手機觸控",
+            "https://pkj99.github.io/demo/media/tvbox.json"
+          ],
+          actionText: "查看設定與資源",
+          url: "#apk"
+        },
+        {
+          id: "freedtv",
+          name: "FreeDTV",
+          tag: "數位電視直播",
+          platform: "Android / TV",
+          status: "LIVE / APK",
+          statusType: "live",
+          icon: "antenna",
+          summary: "專注於免費數位電視與公開頻道聚合的輕量串流工具，啟動快速、頻道切換流暢。",
+          highlights: [
+            "內建 EPG 電子節目表單與頻道分類",
+            "低延遲 HLS/DASH 串流解碼優化",
+            "支援畫面比例調整與硬體解碼切換",
+            "https://pkj99.github.io/demo/tv/"
+          ],
+          actionText: "開啟應用資訊",
+          url: "#apk"
+        },
+        {
+          id: "mytv",
+          name: "myTV",
+          tag: "專屬串流端點",
+          platform: "Android / 跨裝置",
+          status: "DEMO",
+          statusType: "live",
+          icon: "play",
+          summary: "簡潔直覺的個人化電視直播應用，主打穩定低卡頓播放體驗與收藏頻道快速叫出。",
+          highlights: [
+            "一鍵收藏常用頻道與開機自動啟動選項",
+            "支援雙解碼引擎與自動斷線重連",
+            "深色護眼介面設計，適合客廳大螢幕",
+            "http://epg.51zmt.top:8000/e.xml"
+          ],
+          actionText: "檢視應用詳情",
+          url: "#apk"
+        },
+        {
+          id: "webtv",
+          name: "webTV",
+          tag: "免安裝網頁播放",
+          platform: "Browser / Mobile",
+          status: "ONLINE",
+          statusType: "live",
+          icon: "globe",
+          summary: "基於 HTML5 與 HLS.js 的免安裝網頁版 IPTV 播放器，打開手機或電腦瀏覽器即可即時觀看。",
+          highlights: [
+            "支援 M3U / M3U8 線上匯入與即時搜尋頻道",
+            "響應式自適應設計，手機直橫屏無縫切換",
+            "無須安裝 APK，iOS Safari 亦可順暢播放",
+            "https://pkj99.github.io/demo/media/webtv.json"
+          ],
+          actionText: "進入 webTV 展示",
+          url: "https://example.com/webtv"
+        },
+        {
+          id: "tivimate",
+          name: "Tivimate",
+          tag: "專業電視播放器",
+          platform: "Android TV / Google TV",
+          status: "TV PRO",
+          statusType: "apk",
+          icon: "tv",
+          summary: "專為大螢幕電視與遙控器打造的旗艦級 IPTV 播放器，提供現代化 EPG 節目牆與多畫面預覽。",
+          highlights: [
+            "支援多組 M3U / Xtream Codes 訂閱管理",
+            "流暢的電視節目表（EPG）與回看時間軸",
+            "支援子母畫面（PiP）、多分割視窗與排程錄影",
+            "https://pkj99.github.io/demo/media/iptv.m3u"
+          ],
+          actionText: "檢視 Tivimate 資源",
+          url: "#apk"
+        },
+        {
+          id: "diyp",
+          name: "DIYP",
+          tag: "經典影音直播殼",
+          platform: "Android TV / 電視盒",
+          status: "CLASSIC APK",
+          statusType: "apk",
+          icon: "play",
+          summary: "極致輕巧、啟動迅速的經典電視直播殼，廣泛支援各類傳統 TXT/M3U 節目源與百川影音協議。",
+          highlights: [
+            "佔用記憶體極低，老舊電視盒也能流暢運行",
+            "支援自訂節目源連結與本地快取清單",
+            "換台零延遲體驗與簡潔遙控器上下鍵選台",
+            "https://pkj99.github.io/iptv/m3u/iltv.txt"
+          ],
+          actionText: "檢視 DIYP 資源",
+          url: "#apk"
         }
       ]
     },
