@@ -58,7 +58,7 @@ window.PORTAL_DATA = {
             "結合前端動畫引擎實現流暢視覺回饋"
           ],
           actionText: "啟動 AI Game",
-          url: "https://pkj99.github.io/demo/aigame"
+          url: "https://pkj99.github.io/portal/ai/aigame"
         },
         {
           id: "ai-mv",
@@ -76,7 +76,7 @@ window.PORTAL_DATA = {
             "附帶 Prompt 創作參數與分鏡生成流程說明"
           ],
           actionText: "觀看 AI MV",
-          url: "https://pkj99.github.io/demo/aimv"
+          url: "https://pkj99.github.io/portal/ai/aimv"
         },
         {
           id: "ai-voice",
@@ -94,31 +94,30 @@ window.PORTAL_DATA = {
             "支援手機麥克風語音輸入與即時回覆"
           ],
           actionText: "體驗 AI Voice",
-          url: "https://pkj99.github.io/demo/aivoice"
+          url: "https://pkj99.github.io/portal/ai/aivoice"
         },
         {
           id: "ai-webllm",
           name: "webLLM",
           tag: "瀏覽器端推論引擎",
-          platform: "WebGPU / Browser",
+          platform: "Browser",
           status: "LOCAL GPU",
           statusType: "live",
           icon: "cpu",
           directOpen: true,
-          summary: "無須後端伺服器，直接透過瀏覽器 WebGPU 在本機裝置運行的開源大型語言模型推論展示。",
+          summary: "透過瀏覽器在本機裝置運行的開源大型語言模型推論展示。",
           highlights: [
-            "資料完全留存本機瀏覽器，零隱私外洩風險",
-            "WebGPU 硬體加速串流輸出文字回應",
-            "支援離線快取模型權重與手機相容瀏覽器測試"
+            "資料完全留存本機Local LLM，零隱私外洩風險",
+            "Ngrok支援遠端連線"
           ],
           actionText: "啟動 webLLM",
-          url: "https://pkj99.github.io/demo/webllm"
+          url: "https://reload-headband-affront.ngrok-free.dev/"
         },
         {
           id: "ai-slm",
           name: "SLM",
           tag: "輕量小型語言模型",
-          platform: "Edge / Mobile AI",
+          platform: "WebGPU Edge / Mobile AI",
           status: "EDGE AI",
           statusType: "live",
           icon: "sparkles",
@@ -130,7 +129,7 @@ window.PORTAL_DATA = {
             "兼具低記憶體佔用與流暢手機端推論體驗"
           ],
           actionText: "開啟 SLM 展示",
-          url: "https://pkj99.github.io/demo/slm"
+          url: "https://pkj99.github.io/portal/ai/slm"
         },
         {
           id: "ai-cyber",
