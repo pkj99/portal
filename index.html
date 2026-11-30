@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#060913" />
+  <meta name="description" content="PKJ Studio Demo 入口網站 — IPTV 應用、AI 範例展示、YouTube 資源、APK 資源與關於我。" />
+  <title>PKJ Studio — Demo Portal 科技感互動展示入口</title>
+  <link rel="icon" type="image/jpeg" href="assets/pkj-studio-logo.jpg" />
+
+  <!-- Google Fonts (with clean system fallbacks for offline use) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Ambient Sci-Fi Canvas & Cyber Grid -->
+  <div class="bg-layer" aria-hidden="true">
+    <div class="cyber-grid"></div>
+    <div class="orb orb-cyan"></div>
+    <div class="orb orb-violet"></div>
+    <div class="scanline"></div>
+  </div>
+
+  <!-- Top HUD Navigation -->
+  <header class="hud-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="回到頂部">
+        <img src="assets/pkj-studio-logo.jpg" alt="PKJ Studio Logo" class="brand-logo" />
+        <span class="brand-pulse"></span>
+        <span class="brand-text" id="brand-name">PKJ Studio</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主要導覽">
+        <a href="#iptv" class="nav-link">IPTV 應用</a>
+        <a href="#ai" class="nav-link">AI 範例展示</a>
+        <a href="#youtube" class="nav-link">YouTube 資源</a>
+        <a href="#apk" class="nav-link">APK 下載</a>
+        <a href="#about" class="nav-link">關於我</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="hud-clock mono" id="hud-clock" aria-label="系統時間">--:--:--</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero HUD Section -->
+    <section class="hero container">
+      <div class="hero-card hud-frame">
+        <div class="hud-corner tl"></div>
+        <div class="hud-corner tr"></div>
+        <div class="hud-corner bl"></div>
+        <div class="hud-corner br"></div>
+
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="status-pill hero-anim">
+              <span class="dot-live"></span>
+              <span class="mono">SYSTEM ONLINE · MOBILE READY · GSAP CORE</span>
+            </div>
+
+            <h1 class="hero-title hero-anim">
+              PKJ Studio
+              <span class="gradient-text">DEMO PORTAL</span>
+            </h1>
+
+            <p class="hero-desc hero-anim" id="hero-tagline">
+              PKJ Studio Demo 入口網站 — 匯聚 IPTV 應用、AI 範例展示、YouTube 資源與 APK 下載。
+            </p>
+
+            <div class="hero-cta hero-anim">
+              <a href="#iptv" class="btn btn-primary">
+                <span class="icon-slot" data-icon="tv"></span>
+                <span>IPTV 應用</span>
+              </a>
+              <a href="#ai" class="btn btn-secondary">
+                <span class="icon-slot" data-icon="cpu"></span>
+                <span>AI 範例展示</span>
+              </a>
+              <a href="#youtube" class="btn btn-ghost">
+                <span class="icon-slot" data-icon="youtube"></span>
+                <span>YouTube 資源</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-telemetry hero-anim">
+            <div class="telemetry-panel">
+              <div class="hero-logo-banner">
+                <img src="assets/pkj-studio-logo.jpg" alt="PKJ Studio 品牌識別" />
+              </div>
+              <div class="telemetry-head">
+                <span class="mono">SYS.TELEMETRY // OVERVIEW</span>
+                <span class="badge-chip badge-emerald">READY</span>
+              </div>
+              <div class="stats-grid" id="hero-stats"></div>
+              <div class="quick-nodes">
+                <span class="mono node-label">QUICK ACCESS NODES</span>
+                <div class="node-pills">
+                  <button type="button" class="node-pill" data-jump="tvbox">TVBox</button>
+                  <button type="button" class="node-pill" data-jump="freedtv">FreeDTV</button>
+                  <button type="button" class="node-pill" data-jump="mytv">myTV</button>
+                  <button type="button" class="node-pill" data-jump="webtv">webTV</button>
+                  <button type="button" class="node-pill" data-jump="tivimate">Tivimate</button>
+                  <button type="button" class="node-pill" data-jump="diyp">DIYP</button>
+                  <button type="button" class="node-pill" data-jump="ai-game">Game</button>
+                  <button type="button" class="node-pill" data-jump="ai-mv">MV</button>
+                  <button type="button" class="node-pill" data-jump="ai-voice">Voice</button>
+                  <button type="button" class="node-pill" data-jump="ai-webllm">webLLM</button>
+                  <button type="button" class="node-pill" data-jump="ai-slm">SLM</button>
+                  <button type="button" class="node-pill" data-jump="yt-movie">Movie</button>
+                  <button type="button" class="node-pill" data-jump="yt-drama">Drama</button>
+                  <button type="button" class="node-pill" data-jump="yt-music">Music</button>
+                  <button type="button" class="node-pill" data-jump="yt-livetv">Live TV</button>
+                  <button type="button" class="node-pill" data-jump="yt-radio">Radio</button>
+                  <button type="button" class="node-pill" data-jump="yt-karaoke">Karaoke</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter & Search Control Bar -->
+    <section class="control-bar container" aria-label="分類篩選與搜尋">
+      <div class="control-inner hud-frame">
+        <div class="filter-tabs" role="tablist" aria-label="類別篩選">
+          <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">
+            <span class="icon-slot" data-icon="grid"></span>
+            <span>全部類別</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="iptv" role="tab" aria-selected="false">
+            <span class="icon-slot" data-icon="tv"></span>
+            <span>IPTV 應用</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="ai" role="tab" aria-selected="false">
+            <span class="icon-slot" data-icon="cpu"></span>
+            <span>AI 範例展示</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="youtube" role="tab" aria-selected="false">
+            <span class="icon-slot" data-icon="youtube"></span>
+            <span>YouTube 資源</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="apk" role="tab" aria-selected="false">
+            <span class="icon-slot" data-icon="android"></span>
+            <span>APK 下載</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="about" role="tab" aria-selected="false">
+            <span class="icon-slot" data-icon="user"></span>
+            <span>關於我</span>
+          </button>
+        </div>
+
+        <div class="search-box">
+          <span class="icon-slot search-icon" data-icon="search"></span>
+          <input
+            type="search"
+            id="portal-search"
+            placeholder="搜尋 TVBox、Tivimate、webLLM、Karaoke..."
+            aria-label="搜尋展示項目"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic Category Sections (IPTV, AI, YouTube, APK) -->
+    <div id="categories-container"></div>
+
+    <!-- Empty search state -->
+    <div id="empty-state" class="container empty-state hidden">
+      <div class="hud-frame empty-card">
+        <span class="icon-badge accent-violet" data-icon="search"></span>
+        <h3>找不到符合條件的 Demo 項目</h3>
+        <p>請嘗試其他關鍵字，或點選下方按鈕重設篩選條件。</p>
+        <button type="button" class="btn btn-primary" id="reset-filter-btn">顯示全部項目</button>
+      </div>
+    </div>
+
+    <!-- About Me Section -->
+    <section id="about" class="category-section container" data-category="about">
+      <div class="section-header">
+        <div class="section-heading">
+          <span class="icon-badge accent-emerald" data-icon="user"></span>
+          <div>
+            <span class="mono section-kicker">ABOUT &amp; DEVELOPER PROFILE</span>
+            <h2 class="section-title">關於我 · Introduction</h2>
+          </div>
+        </div>
+        <p class="section-desc">開發者簡介、核心技術棧與聯絡方式。</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Introduction Card -->
+        <article class="hud-frame about-card gsap-reveal">
+          <div class="hud-corner tl"></div>
+          <div class="hud-corner br"></div>
+
+          <div class="profile-head">
+            <div class="avatar-ring">
+              <img src="assets/pkj-studio-logo.jpg" alt="PKJ Studio" class="avatar-img" />
+            </div>
+            <div>
+              <span class="badge-chip badge-cyan mono">STUDIO PROFILE</span>
+              <h3 class="profile-name" id="profile-name">PKJ Studio</h3>
+              <p class="profile-role" id="profile-role">Full-Stack &amp; AI Application Studio</p>
+            </div>
+          </div>
+
+          <p class="profile-bio" id="profile-bio"></p>
+        </article>
+
+        <!-- Tech Stack & Contacts Card -->
+        <article class="hud-frame about-card gsap-reveal">
+          <div class="hud-corner tr"></div>
+          <div class="hud-corner bl"></div>
+
+          <div class="skills-block">
+            <span class="mono block-label">TECH STACK &amp; CAPABILITIES</span>
+            <div class="skills-tags" id="profile-skills"></div>
+          </div>
+
+          <div class="contacts-block">
+            <span class="mono block-label">CONNECT CHANNELS</span>
+            <div class="contact-list" id="profile-contacts"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="footer-inner">
+      <p class="mono">© <span id="footer-year">2026</span> PKJ Studio · BUILT WITH HTML5 / JAVASCRIPT / GSAP</p>
+      <p class="footer-hint">支援桌面瀏覽器、iOS / Android 手機與電視大螢幕</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation Dock -->
+  <nav class="mobile-dock" aria-label="手機快速導覽列">
+    <a href="#iptv" class="dock-item" data-dock="iptv">
+      <span class="icon-slot" data-icon="tv"></span>
+      <span>IPTV</span>
+    </a>
+    <a href="#ai" class="dock-item" data-dock="ai">
+      <span class="icon-slot" data-icon="cpu"></span>
+      <span>AI</span>
+    </a>
+    <a href="#youtube" class="dock-item" data-dock="youtube">
+      <span class="icon-slot" data-icon="youtube"></span>
+      <span>YouTube</span>
+    </a>
+    <a href="#apk" class="dock-item" data-dock="apk">
+      <span class="icon-slot" data-icon="android"></span>
+      <span>APK</span>
+    </a>
+    <a href="#about" class="dock-item" data-dock="about">
+      <span class="icon-slot" data-icon="user"></span>
+      <span>關於我</span>
+    </a>
+  </nav>
+
+  <!-- Interactive Item Detail Modal (no scrollbar) -->
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog hud-frame">
+      <div class="hud-corner tl"></div>
+      <div class="hud-corner tr"></div>
+      <div class="hud-corner bl"></div>
+      <div class="hud-corner br"></div>
+
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="關閉視窗">✕</button>
+
+      <div class="modal-header">
+        <span class="icon-badge accent-cyan" id="modal-icon"></span>
+        <div>
+          <span class="mono modal-kicker" id="modal-kicker">CATEGORY // ITEM</span>
+          <h3 class="modal-title" id="modal-title">項目名稱</h3>
+        </div>
+      </div>
+
+      <p class="modal-summary" id="modal-summary"></p>
+
+      <div class="modal-body-grid">
+        <div class="modal-highlights-box">
+          <span class="mono block-label">功能亮點與說明</span>
+          <ul class="modal-highlights" id="modal-highlights"></ul>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modal-launch-btn">
+          <span class="icon-slot" data-icon="external"></span>
+          <span id="modal-launch-text">前往開啟</span>
+        </a>
+        <button type="button" class="btn btn-secondary" id="modal-copy-btn">
+          <span class="icon-slot" data-icon="copy"></span>
+          <span>複製連結</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- GSAP & ScrollTrigger CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+  <!-- App Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
