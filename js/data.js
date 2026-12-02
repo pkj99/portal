@@ -293,7 +293,7 @@ window.PORTAL_DATA = {
             "https://pkj99.github.io/demo/media/tvbox.json"
           ],
           actionText: "查看設定與資源",
-          url: "#apk"
+          url: "#apk|https://pkj99.github.io/demo/media/tvbox.json"
         },
         {
           id: "freedtv",
@@ -311,7 +311,7 @@ window.PORTAL_DATA = {
             "https://pkj99.github.io/demo/tv/"
           ],
           actionText: "開啟應用資訊",
-          url: "#apk"
+          url: "#apk|https://pkj99.github.io/demo/tv/"
         },
         {
           id: "mytv",
@@ -329,7 +329,7 @@ window.PORTAL_DATA = {
             "http://epg.51zmt.top:8000/e.xml"
           ],
           actionText: "檢視應用詳情",
-          url: "#apk"
+          url: "#apk|http://epg.51zmt.top:8000/e.xml"
         },
         {
           id: "webtv",
@@ -347,7 +347,7 @@ window.PORTAL_DATA = {
             "https://pkj99.github.io/demo/media/webtv.json"
           ],
           actionText: "進入 webTV 展示",
-          url: "https://example.com/webtv"
+          url: "#apk|https://pkj99.github.io/demo/media/webtv.json"
         },
         {
           id: "tivimate",
@@ -365,7 +365,7 @@ window.PORTAL_DATA = {
             "https://pkj99.github.io/demo/media/iptv.m3u"
           ],
           actionText: "檢視 Tivimate 資源",
-          url: "#apk"
+          url: "#apk|https://pkj99.github.io/demo/media/iptv.m3u"
         },
         {
           id: "diyp",
@@ -380,10 +380,10 @@ window.PORTAL_DATA = {
             "佔用記憶體極低，老舊電視盒也能流暢運行",
             "支援自訂節目源連結與本地快取清單",
             "換台零延遲體驗與簡潔遙控器上下鍵選台",
-            "https://pkj99.github.io/iptv/m3u/iltv.txt"
+            "https://pkj99.github.io/demo/media/iptv.txt"
           ],
           actionText: "檢視 DIYP 資源",
-          url: "#apk"
+          url: "#apk|https://pkj99.github.io/demo/media/iptv.txt"
         }
       ]
     },

@@ -240,14 +240,21 @@
     const highlightsEl = document.getElementById("modal-highlights");
     highlightsEl.innerHTML = (item.highlights || []).map((h) => `<li>${h}</li>`).join("");
 
-    const targetUrl = item.url || window.location.href;
+    var targetUrl = item.url || window.location.href;
 
     const launchBtn = document.getElementById("modal-launch-btn");
     const launchText = document.getElementById("modal-launch-text");
     launchText.textContent = item.actionText || "前往開啟";
     if (targetUrl.startsWith("#")) {
-      launchBtn.removeAttribute("target");
-      launchBtn.setAttribute("href", targetUrl);
+      if (targetUrl.includes("|")) {
+        const linkUrl = targetUrl.split("|");
+        launchBtn.removeAttribute("target");
+        launchBtn.setAttribute("href", linkUrl[0]);
+        targetUrl = linkUrl[1];
+      } else {
+        launchBtn.removeAttribute("target");
+        launchBtn.setAttribute("href", targetUrl);
+      }
     } else {
       launchBtn.setAttribute("target", "_blank");
       launchBtn.setAttribute("href", targetUrl);
