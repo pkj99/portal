@@ -122,11 +122,11 @@ window.PORTAL_DATA = {
           statusType: "live",
           icon: "sparkles",
           directOpen: true,
-          summary: "專為邊緣運算與行動裝置最佳化的 Small Language Model（SLM）展示，主打低功耗與極速首字回應。",
+          summary: "專為邊緣運算與行動裝置最佳化的 Small Language Model（SLM）展示，主打低功耗與極速首字回應。 (not available for iPhone)",
           highlights: [
             "針對 Phi / Gemma / Qwen 小參數模型進行量化部署",
             "適用於摘要、翻譯、結構化指令與特定領域問答",
-            "兼具低記憶體佔用與流暢手機端推論體驗"
+            "兼具低記憶體佔用與流暢手機端推論體驗"           
           ],
           actionText: "開啟 SLM 展示",
           url: "https://pkj99.github.io/portal/ai/slm"
@@ -140,11 +140,11 @@ window.PORTAL_DATA = {
           statusType: "live",
           icon: "clapperboard",
           directOpen: true,
-          summary: "彙整經典電影、懷舊影片播放清單。",
+          summary: "彙整經典電影、懷舊影片播放清單。(VOD need enabling CORS proxy)",
           highlights: [
             "免額外設定源，直接連線官方高穩定直播流",
             "支援多頻道快速切換與即時新聞掌握",
-            "手機、平板與智慧電視瀏覽器皆可順暢觀看"
+            "手機、平板與智慧電視瀏覽器皆可順暢觀看"           
           ],
           actionText: "開啟 Cyber 服務",
           url: "https://pkj99.github.io/cyber"
