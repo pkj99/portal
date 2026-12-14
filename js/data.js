@@ -411,7 +411,7 @@ window.PORTAL_DATA = {
             "建議於系統設定開啟「允許未知來源安裝」"
           ],
           actionText: "下載 TVBox APK",
-          url: "../apk/tvbox.pkj.v1.0.apk"
+          url: "apk/tvbox.pkj.v1.0.apk"
         },
         {
           id: "apk-freedtv",
@@ -429,7 +429,7 @@ window.PORTAL_DATA = {
             "支援繁體中文介面與時間軸回看"
           ],
           actionText: "下載 FreeDTV APK",
-          url: "../apk/FreeDTV_1.2.3.apk"
+          url: "apk/FreeDTV_1.2.3.apk"
         },
         {
           id: "apk-mytv",
@@ -447,7 +447,7 @@ window.PORTAL_DATA = {
             "支援遠端訂閱連結自動更新"
           ],
           actionText: "下載 myTV APK",
-          url: "../apk/mytv.pkj.v2.0.apk"
+          url: "apk/mytv.pkj.v2.0.apk"
         },
         {
           id: "apk-tivimate",
@@ -465,7 +465,7 @@ window.PORTAL_DATA = {
             "支援硬體解碼與幀率自動切換"
           ],
           actionText: "下載 Tivimate APK",
-          url: "../apk/TiviMate_IPTV_v2.8.0_Premium.apk"
+          url: "apk/TiviMate_IPTV_v2.8.0_Premium.apk"
         },
         {
           id: "apk-diyp",
@@ -483,7 +483,7 @@ window.PORTAL_DATA = {
             "支援回看與自訂 EPG 節目單介面"
           ],
           actionText: "下載 DIYP APK",
-          url: "../apk/DIYP.apk"
+          url: "apk/DIYP.apk"
         },
         {
           id: "apk-webtv",
@@ -501,7 +501,7 @@ window.PORTAL_DATA = {
             "無須安裝 APK，iOS Safari 亦可順暢播放"
           ],
           actionText: "下載 webTV APK",
-          url: "../apk/webtv.pkj.v1.0.apk"
+          url: "apk/webtv.pkj.v1.0.apk"
         }
       ]
     }
