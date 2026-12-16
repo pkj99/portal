@@ -111,7 +111,7 @@ window.PORTAL_DATA = {
             "Ngrok支援遠端連線"
           ],
           actionText: "啟動 webLLM",
-          url: "https://reload-headband-affront.ngrok-free.dev/"
+          url: "https://pkj99.github.io/portal/demo"
         },
         {
           id: "ai-slm",
