@@ -438,6 +438,19 @@ body {
   background: rgba(139, 92, 246, 0.28);
 }
 
+.btn-third {
+  background: linear-gradient(135deg, #530394 0%, #3b82f6 100%);
+  border-color: rgba(248, 75, 248, 0.45);
+  color: #ddd6fe;
+  font-weight: 700;
+}
+
+.btn-third:hover {
+  box-shadow: 0 8px 28px rgba(0, 240, 255, 0.45);
+  transform: translateY(-1px);
+}
+
+
 .btn-ghost {
   background: rgba(255, 255, 255, 0.04);
   border-color: rgba(148, 163, 184, 0.25);
